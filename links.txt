@@ -1,6 +1,7 @@
 ﻿Links diretos dos PDFs - todioxx/livros - branch main
-Gerado em: 04/12/2026 03:34:26
+Gerado em: 04/12/2026 09:11:27
 
+a-divina-comedia-dante-aliguieri.pdf	https://raw.githubusercontent.com/todioxx/livros/main/a-divina-comedia-dante-aliguieri.pdf
 ANELISE ZIMMERMAN - Fundamentos do desenho artístico.pdf	https://raw.githubusercontent.com/todioxx/livros/main/ANELISE%20ZIMMERMAN%20-%20Fundamentos%20do%20desenho%20art%C3%ADstico.pdf
 Coraline - Neil Gaiman.pdf	https://raw.githubusercontent.com/todioxx/livros/main/Coraline%20-%20Neil%20Gaiman.pdf
 crime-castigo.pdf	https://raw.githubusercontent.com/todioxx/livros/main/crime-castigo.pdf
